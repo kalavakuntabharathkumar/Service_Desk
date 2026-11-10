@@ -1,0 +1,1 @@
+const request=require('supertest');const app=require('../src/app');describe('health',()=>{it('reports ready',async()=>{const r=await request(app).get('/api/health');expect(r.status).toBe(200);expect(r.body.status).toBe('ok')})});

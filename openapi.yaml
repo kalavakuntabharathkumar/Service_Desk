@@ -1,0 +1,8 @@
+openapi: 3.0.3
+info: {title: ServiceDesk Pro API, version: 1.0.0}
+servers: [{url: http://localhost:5000/api}]
+paths:
+  /health: {get: {summary: Health check, responses: {'200': {description: Ready}}}}
+  /auth/register: {post: {summary: Requester registration, responses: {'201': {description: Created}}}}
+  /auth/login: {post: {summary: Login, responses: {'200': {description: JWT}}}}
+  /tickets: {get: {summary: List tickets, responses: {'200': {description: List}}}, post: {summary: Create ticket, responses: {'201': {description: Created}}}}
